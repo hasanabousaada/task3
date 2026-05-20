@@ -1,0 +1,58 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+    scroll-behavior: smooth;
+  
+  
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+svg{
+   color: red;
+    width: 40px;
+    height: 40px;
+    padding: 5px;
+
+}
+
+header{
+    border-bottom:rgb(234, 234, 234) solid  ;
+  
+}
+
+.c{
+    display: flex;
+   margin:0 350px ;
+}
+
+.icon8{
+    color: gray;
+    transform: rotate(30deg) ;
+  
+}
+
+.top{
+    display: grid;
+    grid-template-columns:2fr 1fr;
+    gap: 0 20px;
+    
+}
+
+.botton{
+    display: grid;
+    grid-template-columns: repeat(3 ,1fr);
+    gap: 0 20px;
+}
+
+ .circle{
+    transform: translate(-50% ,-50%);
+}
+
+.parent-section4 {
+    background-color: linear-gradient(
+        105deg,#0a191e 70% ,#0f252c 30%
+    );
+}
